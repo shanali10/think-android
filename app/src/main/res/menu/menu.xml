@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/posts"
+        android:icon="@drawable/posts"
+        android:title="@string/posts" />
+
+    <item
+        android:id="@+id/myArt"
+        android:icon="@drawable/my_art"
+        android:title="@string/my_art"/>
+
+    <item
+        android:id="@+id/profile"
+        android:icon="@drawable/profile"
+        android:title="@string/profile"/>
+
+</menu>

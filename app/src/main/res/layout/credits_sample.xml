@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    android:background="@color/bg_color">
+
+    <TextView
+        android:id="@+id/creditsNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="@font/acme"
+        android:text="50 Credits"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/creditsPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:fontFamily="@font/asap"
+        android:text="$2.99"
+        android:textColor="@color/white"
+        app:layout_constraintStart_toStartOf="@+id/creditsNumber"
+        app:layout_constraintTop_toBottomOf="@+id/creditsNumber" />
+
+    <Button
+        android:id="@+id/buyBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="15dp"
+        android:fontFamily="@font/aclonica"
+        android:text="Buy"
+        android:textAllCaps="false"
+        app:cornerRadius="8dp"
+        app:layout_constraintBottom_toBottomOf="@+id/creditsPrice"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/creditsNumber" />
+
+    <View
+        android:id="@+id/view5"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/creditsPrice" />
+
+    <TextView
+        android:id="@+id/cutPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:fontFamily="@font/asap"
+        android:text="$4.99"
+        android:textColor="#FF0000"
+        app:layout_constraintBottom_toBottomOf="@+id/creditsPrice"
+        app:layout_constraintStart_toEndOf="@+id/creditsPrice"
+        app:layout_constraintTop_toTopOf="@+id/creditsPrice" />
+
+    <View
+        android:id="@+id/cutView"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#FF0000"
+        app:layout_constraintBottom_toBottomOf="@+id/cutPrice"
+        app:layout_constraintEnd_toEndOf="@+id/cutPrice"
+        app:layout_constraintStart_toStartOf="@+id/cutPrice"
+        app:layout_constraintTop_toTopOf="@+id/cutPrice" />
+</androidx.constraintlayout.widget.ConstraintLayout>
